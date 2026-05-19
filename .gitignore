@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
+.env
+test_capture.jpg
+NVIDIA Corporation/
+face_landmarker.task
